@@ -1,0 +1,12 @@
+# Settings for tools/build_book.py. Inches throughout.
+[book]
+title = "My Coloring Book"
+author = "Your Name"
+trim_width = 8.5        # 8.5 x 11 is the most common coloring-book size
+trim_height = 11.0
+paper = "white"         # white | cream | standard-color | premium-color (must match what you pick on KDP)
+blank_backs = true      # blank page behind every drawing so markers don't bleed through
+art_margin = 0.5        # minimum white space around each drawing
+cover_background = "#FFFFFF"
+spine_color = "#FFFFFF"
+spine_text_color = "#000000"
