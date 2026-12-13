@@ -1,55 +1,28 @@
-# Prerequisites
-*.d
+# Build output (regenerate with: python tools/build_book.py)
+build/
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# Large working files from drawing apps; export finished pages to pages/ as PNG
+*.psd
+*.kra
+*.procreate
+*.clip
+*.xcf
+*.ai
+*.afdesign
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# Stray PDFs and exports outside build/
+*.pdf
+exports/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
